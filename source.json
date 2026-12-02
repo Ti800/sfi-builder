@@ -17,6 +17,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.15.0-alpha.16",
+          "date": "2026-12-02T02:44:07Z",
+          "localizedDescription": "sing-box v1.15.0-alpha.16 (pre-release)",
+          "downloadURL": "https://github.com/Ti800/sfi-builder/releases/download/v1.15.0-alpha.16/SFI-1.15.0-alpha.16-full-unsigned.ipa",
+          "size": 42546039,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.15.0-alpha.15",
           "date": "2026-11-28T08:02:15Z",
           "localizedDescription": "sing-box v1.15.0-alpha.15 (pre-release)",
@@ -53,11 +61,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.15.0-alpha.15",
-      "versionDate": "2026-11-28T08:02:15Z",
-      "downloadURL": "https://github.com/Ti800/sfi-builder/releases/download/v1.15.0-alpha.15/SFI-1.15.0-alpha.15-full-unsigned.ipa",
-      "size": 42532259,
-      "versionDescription": "sing-box v1.15.0-alpha.15 (pre-release)"
+      "version": "1.15.0-alpha.16",
+      "versionDate": "2026-12-02T02:44:07Z",
+      "downloadURL": "https://github.com/Ti800/sfi-builder/releases/download/v1.15.0-alpha.16/SFI-1.15.0-alpha.16-full-unsigned.ipa",
+      "size": 42546039,
+      "versionDescription": "sing-box v1.15.0-alpha.16 (pre-release)"
     }
   ],
   "news": []
